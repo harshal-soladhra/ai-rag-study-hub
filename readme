@@ -1,0 +1,91 @@
+# 🎓 AI Study Assistant
+
+A smart chatbot that helps you study by answering questions from your PDF documents. Features conversation memory and dark/light theme.
+
+## 📦 Installation
+
+### Backend Setup
+
+```bash
+# 1. Install dependencies
+pip install Flask flask-cors python-dotenv PyPDF2 requests
+
+# 2. Create .env file
+
+# 3. Run backend
+python app.py
+```
+
+### Frontend Setup
+
+```bash
+# 1. Create React app
+npx create-react-app frontend
+cd frontend
+
+# 2. Replace src/App.jsx and src/App.css with provided files
+
+# 3. Update src/index.js:
+# Remove index.css import, keep only App import
+
+# 4. Run frontend
+npm start
+```
+
+## 🚀 Usage
+
+1. **Open** http://localhost:3000
+2. **Upload** your PDF files
+3. **Ask** questions about the content
+4. **Generate** quizzes to test yourself
+5. **Toggle** dark/light theme with moon/sun icon
+
+## ✨ Features
+
+- 🧠 **Memory** - Remembers your name and previous conversations
+- 🌓 **Dark/Light Theme** - Toggle in header
+- 📚 **RAG Q&A** - Answers only from your documents
+- 🎯 **Quiz Generator** - Creates multiple-choice questions
+- 💡 **Smart Suggestions** - Follow-up questions after each answer
+
+## 🧪 Test Memory
+
+```
+You: "My name is Harshal"
+Bot: "Nice to meet you!"
+
+You: "What is my name?"
+Bot: "Your name is Harshal" ✅
+```
+
+## 📁 Project Structure
+
+```
+project/
+├── app.py              # Backend (Flask)
+├── .env                # API key
+├── requirements.txt    # Python packages
+└── frontend/
+    └── src/
+        ├── App.jsx     # React component
+        └── App.css     # Styles
+```
+
+## 🛠️ Tech Stack
+
+- **Backend**: Flask + Groq API
+- **Frontend**: React
+- **Styling**: Pure CSS
+- **PDF Processing**: PyPDF2
+
+## ⚡ Quick Commands
+
+```bash
+# Backend
+python app.py
+
+# Frontend (in another terminal)
+cd frontend && npm start
+```
+
+That's it! 🎉
